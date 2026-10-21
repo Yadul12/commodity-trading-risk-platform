@@ -1,0 +1,10 @@
+# Commodity Trading & Risk Analytics Platform
+# Production Python Dependencies
+pandas==2.2.2
+numpy==1.26.4
+sqlalchemy==2.0.35
+psycopg2-binary==2.9.9
+streamlit==1.38.0
+plotly==5.24.1
+python-dotenv==1.0.1
+pytest==8.3.3
