@@ -171,3 +171,13 @@ Settlement Completion Rate: 48.7%
 Active Surveillance Anomaly Queue: 5 critical exceptions detected
 ========================================================================
 ```
+
+---
+
+## 7. Live GitHub Pages Static Workbench
+
+An interactive static ETRM/CTRM analytical workbench is automatically built from the canonical Python modules (`build_static_site.py`) and deployed to GitHub Pages via `.github/workflows/deploy.yml`:
+
+- **Live URL:** https://yadul12.github.io/commodity-trading-risk-platform/
+- **Rebuild locally:** `python build_static_site.py` (outputs compact strict JSON snapshots, HTML/CSS/JS, and `.nojekyll` into `docs/` with zero external runtime dependencies).
+- **Architecture note:** Pre-computed static snapshots over deterministic synthetic evaluation fixtures (`seed=42`, as of `2026-10-20`); runs entirely in the browser with no live PostgreSQL, SQLite, or Streamlit server required.
